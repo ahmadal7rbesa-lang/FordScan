@@ -1,1 +1,1 @@
-Trigger GitHub Actions build for FordScan.
+Trigger FordScan APK build retry.
